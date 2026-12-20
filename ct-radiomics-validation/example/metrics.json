@@ -1,0 +1,73 @@
+{
+  "data": "Fully synthetic features, labels and reader decisions",
+  "development_oof": {
+    "n": 500,
+    "auc": 0.866202480992397,
+    "brier": 0.1521560455188182,
+    "observed_fraction": 0.51,
+    "mean_probability": 0.5099801365147256,
+    "predicted_minus_observed": -1.9863485274385084e-05
+  },
+  "held_out": {
+    "n": 180,
+    "auc": 0.8488443950067975,
+    "brier": 0.2015061765790741,
+    "observed_fraction": 0.5166666666666667,
+    "mean_probability": 0.6862514122324516,
+    "predicted_minus_observed": 0.16958474556578484
+  },
+  "outer_folds": [
+    {
+      "fold": 1,
+      "test_n": 100,
+      "lr_C": 10.0,
+      "selected": 4
+    },
+    {
+      "fold": 2,
+      "test_n": 100,
+      "lr_C": 0.1,
+      "selected": 3
+    },
+    {
+      "fold": 3,
+      "test_n": 100,
+      "lr_C": 0.1,
+      "selected": 4
+    },
+    {
+      "fold": 4,
+      "test_n": 100,
+      "lr_C": 1.0,
+      "selected": 4
+    },
+    {
+      "fold": 5,
+      "test_n": 100,
+      "lr_C": 0.01,
+      "selected": 4
+    }
+  ],
+  "final_lr_C": 1.0,
+  "final_features": 4,
+  "simulated_readers": {
+    "Reader A": {
+      "n": 180,
+      "corrected": 12,
+      "reversed": 15,
+      "accuracy_before": 0.7833333333333333,
+      "accuracy_after": 0.7666666666666667,
+      "delta": -0.016666666666666666,
+      "mcnemar_p": 0.7011080384254456
+    },
+    "Reader B": {
+      "n": 180,
+      "corrected": 8,
+      "reversed": 19,
+      "accuracy_before": 0.8333333333333334,
+      "accuracy_after": 0.7722222222222223,
+      "delta": -0.06111111111111111,
+      "mcnemar_p": 0.052238985896110535
+    }
+  }
+}
